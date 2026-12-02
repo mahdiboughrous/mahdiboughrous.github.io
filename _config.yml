@@ -1,0 +1,27 @@
+title: Mahdi Boughrous
+description: PhD Researcher in Artificial Intelligence & Computer Science — UAV-Assisted Mobile Edge Computing, Multi-Agent Reinforcement Learning, and Mean-Field Games.
+url: "https://boughrous.com"
+baseurl: ""
+
+author:
+  name: Mahdi Boughrous
+  role: PhD Researcher in Artificial Intelligence & Computer Science
+  affiliation: TIAD Laboratory, FST Béni Mellal, Sultan Moulay Slimane University
+  location: Béni Mellal, Morocco
+  email: mahdi.boughrous@usms.ac.ma
+  orcid: 0009-0005-7709-568X
+  github: mahdiboughrous
+  # scholar: YOUR_GOOGLE_SCHOLAR_ID
+  # linkedin: YOUR_LINKEDIN_HANDLE
+
+permalink: /:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

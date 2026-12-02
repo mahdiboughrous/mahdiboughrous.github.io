@@ -1,0 +1,14 @@
+<li class="pub-item">
+  <div class="pub-header">
+    <span class="pub-badge pub-badge-{{ include.pub.status | downcase | replace: ' ', '-' }}">{{ include.pub.status }}</span>
+    <span class="pub-year">{{ include.pub.year }}</span>
+  </div>
+  <div class="pub-title">{{ include.pub.title }}</div>
+  <div class="pub-authors">{{ include.pub.authors }}</div>
+  <div class="pub-venue">
+    <em>{{ include.pub.venue }}</em>
+    {% if include.pub.doi %}
+      &middot; <a href="{{ include.pub.url }}" target="_blank" rel="noopener">DOI: {{ include.pub.doi }}</a>
+    {% endif %}
+  </div>
+</li>
