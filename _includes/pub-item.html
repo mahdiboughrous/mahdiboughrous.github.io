@@ -14,20 +14,28 @@
   {% if include.pub.abstract or include.pub.bibtex %}
     <div class="pub-actions">
       {% if include.pub.abstract %}
-        <details class="pub-toggle">
-          <summary>Abstract</summary>
-          <div class="pub-abstract-box">{{ include.pub.abstract }}</div>
-        </details>
+        <button type="button" class="pub-action-btn" data-panel="abstract" aria-expanded="false">Abstract</button>
       {% endif %}
       {% if include.pub.bibtex %}
-        <details class="pub-toggle">
-          <summary>BibTeX</summary>
+        <button type="button" class="pub-action-btn" data-panel="bibtex" aria-expanded="false">BibTeX</button>
+      {% endif %}
+    </div>
+    {% if include.pub.abstract %}
+      <div class="pub-panel" data-panel="abstract" aria-hidden="true">
+        <div class="pub-panel-inner">
+          <div class="pub-abstract-box">{{ include.pub.abstract }}</div>
+        </div>
+      </div>
+    {% endif %}
+    {% if include.pub.bibtex %}
+      <div class="pub-panel" data-panel="bibtex" aria-hidden="true">
+        <div class="pub-panel-inner">
           <div class="pub-bibtex-box">
             <button type="button" class="pub-copy-btn" onclick="var b=this;navigator.clipboard.writeText(b.nextElementSibling.textContent).then(function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy';},1500);});">Copy</button>
             <pre><code>{{ include.pub.bibtex | escape }}</code></pre>
           </div>
-        </details>
-      {% endif %}
-    </div>
+        </div>
+      </div>
+    {% endif %}
   {% endif %}
 </li>

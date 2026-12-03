@@ -12,7 +12,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   {% include header.html %}
@@ -20,5 +22,31 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  <script>
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest('.pub-action-btn');
+      if (!btn) return;
+      var item = btn.closest('.pub-item');
+      var target = btn.getAttribute('data-panel');
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      item.querySelectorAll('.pub-action-btn').forEach(function (b) {
+        b.setAttribute('aria-expanded', 'false');
+      });
+      item.querySelectorAll('.pub-panel').forEach(function (p) {
+        p.classList.remove('is-open');
+        p.setAttribute('aria-hidden', 'true');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        var panel = item.querySelector('.pub-panel[data-panel="' + target + '"]');
+        if (panel) {
+          panel.classList.add('is-open');
+          panel.setAttribute('aria-hidden', 'false');
+        }
+      }
+    });
+  </script>
 </body>
 </html>

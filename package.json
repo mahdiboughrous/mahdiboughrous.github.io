@@ -1,0 +1,13 @@
+{
+  "name": "mahdiboughrous-github-io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "docker compose up",
+    "dev:down": "docker compose down",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

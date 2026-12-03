@@ -17,6 +17,7 @@ author:
   linkedin: mahdiboughrous
 
 permalink: /:title/
+theme: null
 
 plugins:
   - jekyll-seo-tag
@@ -31,7 +32,15 @@ social:
     - https://www.linkedin.com/in/mahdiboughrous
 
 exclude:
+  - AGENTS.md
   - Gemfile
   - Gemfile.lock
   - README.md
   - vendor
+  - Dockerfile.dev
+  - compose.yaml
+  - package.json
+  - package-lock.json
+  - node_modules
+  - scripts
+  - screenshots

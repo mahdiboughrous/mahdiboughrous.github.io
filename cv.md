@@ -17,9 +17,9 @@ permalink: /cv/
     <span class="cv-entry-title">PhD in Artificial Intelligence</span>
     <span class="cv-entry-date">Nov 2025 – Present</span>
   </div>
-  <div class="cv-entry-org">FST Béni Mellal, Sultan Moulay Slimane University, Morocco</div>
+  <div class="cv-entry-org"><a href="https://fstbm.ac.ma/" target="_blank" rel="noopener">FST Béni Mellal</a>, <a href="https://www.usms.ac.ma/en" target="_blank" rel="noopener">Sultan Moulay Slimane University</a>, Morocco</div>
   <ul>
-    <li><strong>Lab &amp; Advisor:</strong> TIAD Laboratory; supervised by Prof. Driss Ait Omar.</li>
+    <li><strong>Lab &amp; Advisor:</strong> TIAD Laboratory; supervised by <a href="https://scholar.google.com/citations?user=QAeTYeIAAAAJ" target="_blank" rel="noopener">Prof. Driss Ait Omar</a>.</li>
     <li><strong>Dissertation:</strong> <em>Intelligent Resource Optimization in UAV-Based Edge Networks</em> (<em>“Optimisation intelligente des ressources dans les réseaux Edge à base de drones UAV”</em>).</li>
   </ul>
 </div>

@@ -24,11 +24,29 @@ The `CNAME` file is already set to `boughrous.com`. At your domain registrar (DN
 2. **Optional `www` subdomain (`www.boughrous.com`)** — add a `CNAME` record pointing to `mahdiboughrous.github.io`.
 3. In GitHub **Settings → Pages**, enable **Enforce HTTPS** once DNS propagation completes.
 
-## Local Preview (Optional)
+## Local Development & Responsiveness Testing
 
-If you have Ruby and Bundler installed:
+Start the Jekyll dev server with LiveReload via Docker Desktop:
+
+```bash
+docker compose up
+```
+
+Then open `http://localhost:4000`. Edits to CSS, layouts, includes, and Markdown files auto-refresh the browser.
+
+To capture full-page screenshots and check for horizontal overflow across mobile (`375x812`), tablet (`768x1024`), and desktop (`1280x800`) viewports (with the dev server running):
+
+```bash
+npm run screenshots
+```
+
+Screenshots are saved to `screenshots/` (gitignored).
+
+### Native Ruby (Optional)
+
+If you prefer running Ruby and Bundler directly without Docker:
 
 ```bash
 bundle install
-bundle exec jekyll serve
+bundle exec jekyll serve --livereload
 ```

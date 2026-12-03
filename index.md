@@ -22,11 +22,10 @@ permalink: /
     <p>Mean-Field Games (MFG), Lyapunov drift-plus-penalty optimization, stochastic queue stability, and convex/KKT decomposition.</p>
   </div>
 </div>
-<p style="margin-top: 1rem;">
+<div class="action-links">
   <a href="{{ '/research/' | relative_url }}">Explore active research thrusts &rarr;</a>
-  &nbsp;&middot;&nbsp;
   <a href="{{ '/cv/' | relative_url }}">View full Curriculum Vitae &rarr;</a>
-</p>
+</div>
 
 <h2>Selected Articles</h2>
 <ul class="pub-list">
