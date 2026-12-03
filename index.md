@@ -16,7 +16,7 @@ permalink: /
   <div class="pill-links">
     <a class="pill-link" href="mailto:{{ site.author.email }}">Email</a>
     <a class="pill-link" href="https://orcid.org/{{ site.author.orcid }}" target="_blank" rel="noopener">ORCID</a>
-    <a class="pill-link" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+    <a class="pill-link" href="https://scholar.google.com/citations?user={{ site.author.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
     <a class="pill-link" href="{{ '/assets/pdf/CV_Mahdi_Boughrous.pdf' | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
   </div>
 </section>
@@ -37,13 +37,13 @@ permalink: /
   </div>
 </div>
 
-<h2>Selected Publications &amp; Manuscripts</h2>
+<h2>Selected Articles</h2>
 <ul class="pub-list">
-  {% assign selected_pubs = site.data.publications | where: "selected", true %}
-  {% for pub in selected_pubs %}
+  {% assign selected_articles = site.data.articles | where: "selected", true %}
+  {% for pub in selected_articles %}
     {% include pub-item.html pub=pub %}
   {% endfor %}
 </ul>
 <p style="margin-top: 1rem;">
-  <a href="{{ '/publications/' | relative_url }}">View all publications &rarr;</a>
+  <a href="{{ '/articles/' | relative_url }}">View all articles &rarr;</a>
 </p>

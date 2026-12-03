@@ -6,8 +6,8 @@ Personal academic website for **Mahdi Boughrous** (`https://boughrous.com`), bui
 
 - **Profile & links:** `_config.yml`
 - **Navigation tabs:** `_data/navigation.yml`
-- **Publications:** `_data/publications.yml`
-- **Pages:** `index.md`, `research.md`, `publications.md`, `cv.md`
+- **Articles:** `_data/articles.yml`
+- **Pages:** `index.md`, `research.md`, `articles.md`, `cv.md`
 - **CV PDF:** `assets/pdf/CV_Mahdi_Boughrous.pdf`
 
 Every push to `main` triggers `.github/workflows/jekyll.yml` to build and deploy automatically.

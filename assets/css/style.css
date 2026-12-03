@@ -10,8 +10,6 @@
   --badge-pub-fg: #ffffff;
   --badge-rev-bg: #e5e5e5;
   --badge-rev-fg: #111111;
-  --badge-prep-bg: #f5f5f5;
-  --badge-prep-fg: #404040;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-serif: 'Newsreader', Georgia, Cambria, serif;
 }
@@ -221,7 +219,7 @@ li {
   color: var(--text-muted);
 }
 
-/* Publications */
+/* Articles */
 .pub-list {
   list-style: none;
   padding: 0;
@@ -263,11 +261,6 @@ li {
   color: var(--badge-rev-fg);
 }
 
-.pub-badge-in-preparation {
-  background-color: var(--badge-prep-bg);
-  color: var(--badge-prep-fg);
-}
-
 .pub-year {
   font-size: 0.85rem;
   color: var(--text-muted);
@@ -288,6 +281,84 @@ li {
 .pub-venue {
   font-size: 0.9rem;
   color: var(--text-muted);
+}
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+}
+
+.pub-toggle {
+  display: inline-block;
+}
+
+.pub-toggle[open] {
+  flex-basis: 100%;
+}
+
+.pub-toggle summary {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--bg-subtle);
+  color: var(--text);
+  user-select: none;
+}
+
+.pub-toggle summary:hover {
+  border-color: var(--accent);
+}
+
+.pub-abstract-box {
+  margin-top: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg-subtle);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.pub-bibtex-box {
+  position: relative;
+  margin-top: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg-subtle);
+  padding: 0.75rem 0.9rem;
+}
+
+.pub-bibtex-box pre {
+  margin: 0;
+  overflow-x: auto;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.pub-copy-btn {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.pub-copy-btn:hover {
+  border-color: var(--accent);
 }
 
 /* CV Entries */

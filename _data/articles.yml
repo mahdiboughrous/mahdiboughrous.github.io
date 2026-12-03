@@ -1,0 +1,35 @@
+- title: "UAV-CacheTrace V1.0: A 140-Million-Row Synthetic Mobility–Content Trace for Aerial Edge-Caching and Trajectory Planning Research"
+  authors: "<strong>M. Boughrous</strong> and D. Ait Omar"
+  venue: "Communications in Computer and Information Science (CCIS), pp. 235–250, Springer Nature Switzerland"
+  year: 2026
+  status: Published
+  doi: "10.1007/978-3-032-16281-6_18"
+  url: "https://doi.org/10.1007/978-3-032-16281-6_18"
+  selected: true
+  abstract: "We present <strong>UAV-CacheTrace v1.0</strong>, a 140-million-row synthetic mobility&ndash;content trace that fuses a 70-day, 100 k-device urban trajectory corpus with time-varying video popularity derived from multi-regional trending statistics. Each record encodes a user identifier, 30-min time slot, 500 m &times; 500 m geo-cell, requested content ID, category, and file size, yielding a reproducible benchmark for cooperative caching, trajectory planning, and multi-agent reinforcement learning (MARL) in next-generation aerial edge networks. To mimic real workloads, content popularity follows a Zipf-like decay calibrated on viral bursts, while a density-aware spatial partition preserves hotspot heterogeneity. Validation confirms that the trace reproduces circadian and weekly cycles (<em>r</em><sub>24 h</sub> = 0.978) and attains a Zipf exponent &alpha; &approx; 0.8&mdash;values consistent with field measurements. The full CSV (&approx;5 GB), generation scripts, random seeds, and baseline MARL policies are released under CC-BY 4.0, enabling transparent comparison across algorithms and laboratories. By bridging realistic human mobility with non-stationary multimedia demand, <strong>UAV-CacheTrace</strong> lowers the simulation-to-deployment gap for studies on edge caching, mobility prediction, federated learning, and energy-aware UAV swarms."
+  bibtex: |
+    @inbook{Boughrous_2026,
+      title     = {UAV-CacheTrace V1.0: A 140-Million-Row Synthetic Mobility--Content Trace for Aerial Edge-Caching and Trajectory Planning Research},
+      author    = {Boughrous, Mahdi and Ait Omar, Driss},
+      booktitle = {Smart Computing and Systems},
+      series    = {Communications in Computer and Information Science},
+      pages     = {235--250},
+      year      = {2026},
+      publisher = {Springer Nature Switzerland},
+      doi       = {10.1007/978-3-032-16281-6_18},
+      url       = {https://doi.org/10.1007/978-3-032-16281-6_18}
+    }
+
+- title: "Entropy-Regularized Mean-Field Games for Mobile Edge Computing with Transient Finite-Buffer Admission and Device-Side Reattempts"
+  authors: "<strong>M. Boughrous</strong> and D. Ait Omar"
+  venue: "Submitted to Computer Networks (Elsevier)"
+  year: 2026
+  status: Under Review
+  selected: true
+
+- title: "Lyapunov-Guided Bi-Level Multi-Agent Reinforcement Learning for Trajectory and Resource Optimization in Multi-UAV Edge Networks"
+  authors: "<strong>M. Boughrous</strong> and D. Ait Omar"
+  venue: "Submitted to IEEE Transactions on Mobile Computing"
+  year: 2026
+  status: Under Review
+  selected: true
