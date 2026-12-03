@@ -1,0 +1,65 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ site.url }}/#profilepage",
+      "url": "{{ site.url }}/",
+      "name": "{{ site.author.name }} — AI & UAV Edge Networks Researcher",
+      "mainEntity": {
+        "@id": "{{ site.url }}/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": {{ site.author.name | jsonify }},
+      "givenName": "Mahdi",
+      "familyName": "Boughrous",
+      "alternateName": ["M. Boughrous"],
+      "url": "{{ site.url }}/",
+      "image": "{{ site.url }}/assets/img/mahdi-boughrous.jpg",
+      "email": "mailto:{{ site.author.email }}",
+      "jobTitle": {{ site.author.role | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "affiliation": {
+        "@type": "Organization",
+        "name": {{ site.author.affiliation | jsonify }}
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Sultan Moulay Slimane University"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Google Cloud Certified Professional Machine Learning Engineer",
+        "credentialCategory": "Professional Certification"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Béni Mellal",
+        "addressCountry": "MA"
+      },
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "UAV-Assisted Mobile Edge Computing",
+        "Unmanned Aerial Vehicles (UAV)",
+        "Multi-Agent Reinforcement Learning",
+        "Safe Control",
+        "Control Barrier Functions",
+        "Mean-Field Games",
+        "Lyapunov Optimization",
+        "Aerial Edge Caching",
+        "UAV-CacheTrace"
+      ],
+      "sameAs": [
+        "https://orcid.org/{{ site.author.orcid }}",
+        "https://scholar.google.com/citations?user={{ site.author.scholar }}",
+        "https://github.com/{{ site.author.github }}",
+        "https://www.linkedin.com/in/{{ site.author.linkedin }}"
+      ]
+    }
+  ]
+}
+</script>

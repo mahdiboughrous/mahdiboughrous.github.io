@@ -151,7 +151,29 @@ li {
 
 /* Hero / Profile */
 .hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
   margin-bottom: 2rem;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-photo-wrap {
+  flex-shrink: 0;
+}
+
+.hero-photo {
+  display: block;
+  width: 168px;
+  height: 168px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
 }
 
 .hero-name-row {
@@ -449,6 +471,14 @@ li {
 }
 
 @media (max-width: 600px) {
+  .hero {
+    flex-direction: column-reverse;
+    gap: 1.25rem;
+  }
+  .hero-photo {
+    width: 124px;
+    height: 124px;
+  }
   .header-inner {
     padding: 0.5rem 0;
   }

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Curriculum Vitae
+description: "Curriculum Vitae of Mahdi Boughrous — PhD Researcher in Artificial Intelligence at TIAD Laboratory, Sultan Moulay Slimane University, specializing in UAV Edge Networks and MARL."
 permalink: /cv/
 ---
 

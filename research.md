@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Research
+title: Research — AI & UAV Edge Networks
+description: "Research by Mahdi Boughrous on Artificial Intelligence, UAV-assisted Mobile Edge Computing, Safe Bi-Level MARL (L-MAPPO), Mean-Field Games, and UAV-CacheTrace."
 permalink: /research/
 ---
 
@@ -24,4 +25,10 @@ permalink: /research/
 <h3>Permutation-Equivariant Aerial Edge Caching</h3>
 <p>
   Developed Deep Sets multi-agent reinforcement learning policies with dynamic curriculum shaping for joint UAV trajectory planning and open-catalog caching evaluated on large-scale urban mobility traces (YJMob100K) and the 140-million-row <strong>UAV-CacheTrace V1.0</strong> dataset.
+</p>
+
+<p style="margin-top: 1.5rem;">
+  <a href="{{ '/articles/' | relative_url }}">View publications &amp; preprints &rarr;</a>
+  &nbsp;&middot;&nbsp;
+  <a href="{{ '/cv/' | relative_url }}">View Curriculum Vitae &rarr;</a>
 </p>

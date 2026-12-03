@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Articles
+title: Articles & Publications
+description: "Academic publications and preprints by Mahdi Boughrous on UAV-CacheTrace V1.0, Mean-Field Games for Mobile Edge Computing, and Multi-Agent Reinforcement Learning."
 permalink: /articles/
 ---
 

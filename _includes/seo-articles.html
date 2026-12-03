@@ -1,0 +1,39 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% for pub in site.data.articles %}
+    {
+      "@type": "ScholarlyArticle",
+      "headline": {{ pub.title | jsonify }},
+      "name": {{ pub.title | jsonify }},
+      "datePublished": "{{ pub.year }}",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#person",
+          "name": {{ site.author.name | jsonify }},
+          "url": "{{ site.url }}/"
+        },
+        {
+          "@type": "Person",
+          "name": "Driss Ait Omar"
+        }
+      ],
+      "isPartOf": {
+        "@type": "PublicationIssue",
+        "name": {{ pub.venue | jsonify }}
+      },
+      "url": "{% if pub.url %}{{ pub.url }}{% else %}{{ site.url }}/articles/{% endif %}"{% if pub.doi %},
+      "sameAs": "https://doi.org/{{ pub.doi }}",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": {{ pub.doi | jsonify }}
+      }{% endif %}{% if pub.abstract %},
+      "abstract": {{ pub.abstract | strip_html | jsonify }}{% endif %}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>

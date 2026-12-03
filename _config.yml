@@ -1,7 +1,9 @@
 title: Mahdi Boughrous
-description: PhD Researcher in Artificial Intelligence & Computer Science — UAV-Assisted Mobile Edge Computing, Multi-Agent Reinforcement Learning, and Mean-Field Games.
+tagline: PhD Researcher in Artificial Intelligence & UAV Edge Networks
+description: Mahdi Boughrous — PhD Researcher in Artificial Intelligence & Computer Science specializing in UAV-assisted Mobile Edge Computing, Multi-Agent Reinforcement Learning, Safe Control, and Mean-Field Games.
 url: "https://boughrous.com"
 baseurl: ""
+lang: en_US
 
 author:
   name: Mahdi Boughrous
@@ -19,6 +21,14 @@ permalink: /:title/
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+
+social:
+  name: Mahdi Boughrous
+  links:
+    - https://orcid.org/0009-0005-7709-568X
+    - https://scholar.google.com/citations?user=xUsI1G4AAAAJ
+    - https://github.com/mahdiboughrous
+    - https://www.linkedin.com/in/mahdiboughrous
 
 exclude:
   - Gemfile

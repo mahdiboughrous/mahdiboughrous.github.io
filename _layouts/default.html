@@ -3,8 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != "About" %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-  {% seo %}
+  <title>{% if page.url == '/' %}{{ site.author.name }} — AI &amp; UAV Edge Networks Researcher{% elsif page.title %}{{ page.title }} — {{ site.author.name }}{% else %}{{ site.author.name }}{% endif %}</title>
+  <meta name="author" content="{{ site.author.name }}">
+  <meta name="keywords" content="Mahdi Boughrous, Mahdi Boughrous AI, Mahdi Boughrous UAV, Artificial Intelligence, UAV Mobile Edge Computing, Multi-Agent Reinforcement Learning, Mean-Field Games, Control Barrier Functions, UAV-CacheTrace, TIAD Laboratory">
+  {% seo title=false %}
+  {% if page.url == '/' %}{% include seo-person.html %}{% endif %}
+  {% if page.url == '/articles/' %}{% include seo-articles.html %}{% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
